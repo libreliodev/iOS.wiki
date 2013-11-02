@@ -8,7 +8,7 @@ The app launcher icon needs to be provided in 9 different sizes:
 * Icon-72.png: 72x72 px. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Icon72.png).
 * Icon-72@2x.png: 144x144 px. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Icon-72@2x.png). 
 * Icon-76.png: 76x76 px. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Icon-76.png).
-* Icon-76@2x.png: 152x152 px. . [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Icon-76@2x.png).
+* Icon-76@2x.png: 152x152 px. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Icon-76@2x.png).
 * Icon-512.png: 512x512 px. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Icon-512.png).
 * Icon-512@2x.png: 1024x1024 px.[Example](https://raw.github.com/libreliodev/iOS/master/Wind/Icon-512@2x.png).
 
@@ -16,25 +16,27 @@ The app launcher icon needs to be provided in 9 different sizes:
 
 The splash screen appears briefly when the app is launched. It needs to be provided in 7 versions:
 
-* Default.png: splash screen on iPhone 3 - 320x480 px. Example.
-* Default@2x.png: splash screen on iPhone 4 retina - 640x960 px. Example
-* Default-568h@2x.png: splash screen on iPhone 5 - 640x1136 px. Example
-* Default-Landscape.png: splash screen on iPad in landscape mode - 1024x768 px. Example.
-* Default-Landscape@2x.png: splash screen on iPad Retina in landscape mode - 2048x1536 px. Example
-* Default-Portrait.png: splash screen on iPad in portrait mode - 768x1024 px. Example.
-* Default-Portrait@2x.png: splash screen on iPad Retinain portrait mode - 1536x2048 px. Exemple
+* Default.png: splash screen on iPhone 3 - 320x480 px. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Default.png).
+* Default@2x.png: splash screen on iPhone 4 retina - 640x960 px.  [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Default@2x.png).
+* Default-568h@2x.png: splash screen on iPhone 5 - 640x1136 px.  [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Default-568@2x.png)
+* Default-Landscape.png: splash screen on iPad in landscape mode - 1024x768 px. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Default-Landscape.png).
+* Default-Landscape@2x.png: splash screen on iPad Retina in landscape mode - 2048x1536 px. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Default-Landscape@2x.png).
+* Default-Portrait.png: splash screen on iPad in portrait mode - 768x1024 px. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Default-Portrait.png).
+* Default-Portrait@2x.png: splash screen on iPad Retinain portrait mode - 1536x2048 px. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Default-Portrait@2x.png).
+
  
 
 ### Generic cover
 
 The generic cover is used inside the newsstand icon, and on the App Store. It needs to be provided in 2 sizes:
 
-* generic.png: 300 px in larger dimension
-* generic-512@2x.png: 1024 px in larger dimension
+* generic.png: 300 px in larger dimension. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/generic.png).
+
+* generic-512@2x.png: 1024 px in larger dimension [Example](https://raw.github.com/libreliodev/iOS/master/Wind/generic-512@2x.png).
  
 
 ### Grid background
 
-The  grid background needs to be provided in 1024x1024 size, and named  Magazines_background.png. Example.
+The  grid background needs to be provided in 1024x1024 size, and named  Magazines_background.png. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Magazines_background.png).
 
  
