@@ -1,0 +1,40 @@
+Launcher Icon
+
+The app launcher icon needs to be provided in 9 different sizes:
+
+Icon.png: 57x57 px. Example.
+Icon@2x.png: 114x114 px.
+Icon-60@2x.png: 120x120 px
+Icon-72.png: 72x72 px. Example.
+Icon-72@2x.png: 144x144 px. 
+Icon-76.png: 76x76 px
+Icon-76@2x.png: 152x152 px
+Icon-512.png: 512x512 px. Example.
+Icon-512@2x.png: 1024x1024 px. Example
+
+Splash Screen
+
+472_trekThe splash screen appears briefly when the app is launched. It needs to be provided in 7 versions:
+
+Default.png: splash screen on iPhone 3 - 320x480 px. Example.
+Default@2x.png: splash screen on iPhone 4 retina - 640x960 px. Example
+Default-568h@2x.png: splash screen on iPhone 5 - 640x1136 px. Example
+Default-Landscape.png: splash screen on iPad in landscape mode - 1024x768 px. Example.
+Default-Landscape@2x.png: splash screen on iPad Retina in landscape mode - 2048x1536 px. Example
+Default-Portrait.png: splash screen on iPad in portrait mode - 768x1024 px. Example.
+Default-Portrait@2x.png: splash screen on iPad Retinain portrait mode - 1536x2048 px. Exemple
+ 
+
+Generic cover
+
+The generic cover is used inside the newsstand icon, and on the App Store. It needs to be provided in 2 sizes:
+
+generic.png: 300 px in larger dimension
+generic-512@2x.png: 1024 px in larger dimension
+ 
+
+ Grid background
+
+The  grid background needs to be provided in 1024x1024 size, and named  Magazines_background.png. Example.
+
+ 
