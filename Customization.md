@@ -2,8 +2,8 @@
 
 The app launcher icon needs to be provided in 9 different sizes:
 
-* Icon.png: 57x57 px. Example.
-* Icon@2x.png: 114x114 px.
+* Icon.png: 57x57 px. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Icon.png).
+* Icon@2x.png: 114x114 px [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Icon@2x.png).
 * Icon-60@2x.png: 120x120 px
 * Icon-72.png: 72x72 px. Example.
 * Icon-72@2x.png: 144x144 px. 
