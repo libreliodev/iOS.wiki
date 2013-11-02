@@ -3,14 +3,14 @@
 The app launcher icon needs to be provided in 9 different sizes:
 
 * Icon.png: 57x57 px. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Icon.png).
-* Icon@2x.png: 114x114 px [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Icon@2x.png).
-* Icon-60@2x.png: 120x120 px
-* Icon-72.png: 72x72 px. Example.
-* Icon-72@2x.png: 144x144 px. 
-* Icon-76.png: 76x76 px
-* Icon-76@2x.png: 152x152 px
-* Icon-512.png: 512x512 px. Example.
-* Icon-512@2x.png: 1024x1024 px. Example
+* Icon@2x.png: 114x114 px. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Icon@2x.png).
+* Icon-60@2x.png: 120x120 px. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Icon60@2x.png).
+* Icon-72.png: 72x72 px. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Icon72.png).
+* Icon-72@2x.png: 144x144 px. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Icon-72@2x.png). 
+* Icon-76.png: 76x76 px. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Icon-76.png).
+* Icon-76@2x.png: 152x152 px. . [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Icon-76@2x.png).
+* Icon-512.png: 512x512 px. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Icon-512.png).
+* Icon-512@2x.png: 1024x1024 px.[Example](https://raw.github.com/libreliodev/iOS/master/Wind/Icon-512@2x.png).
 
 ### Splash Screen
 
