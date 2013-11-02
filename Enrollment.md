@@ -3,7 +3,7 @@ Instructions are provided on the [Apple Developer site](https://developer.apple.
 ![](https://raw.github.com/libreliodev/iOS/master/Resources/Loader.png)
 
 
-![](https://raw.github.com/libreliodev/iOS/wiki/ic_launcher.png)
+![](ic_launcher.png)
 
 
 
