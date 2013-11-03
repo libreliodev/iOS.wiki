@@ -4,11 +4,11 @@ The app launcher icon needs to be provided in 9 different sizes:
 
 * Icon.png: 57x57 px. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Icon.png).
 * Icon@2x.png: 114x114 px. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Icon@2x.png).
-* Icon-60@2x.png: 120x120 px. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Icon60@2x.png).
+* Icon-60@2x.png: 120x120 px.
 * Icon-72.png: 72x72 px. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Icon72.png).
 * Icon-72@2x.png: 144x144 px. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Icon-72@2x.png). 
-* Icon-76.png: 76x76 px. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Icon-76.png).
-* Icon-76@2x.png: 152x152 px. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Icon-76@2x.png).
+* Icon-76.png: 76x76 px.
+* Icon-76@2x.png: 152x152 px.
 * Icon-512.png: 512x512 px. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Icon-512.png).
 * Icon-512@2x.png: 1024x1024 px.[Example](https://raw.github.com/libreliodev/iOS/master/Wind/Icon-512@2x.png).
 
@@ -22,17 +22,16 @@ The splash screen appears briefly when the app is launched. It needs to be provi
 * Default-Landscape.png: splash screen on iPad in landscape mode - 1024x768 px. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Default-Landscape.png).
 * Default-Landscape@2x.png: splash screen on iPad Retina in landscape mode - 2048x1536 px. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Default-Landscape@2x.png).
 * Default-Portrait.png: splash screen on iPad in portrait mode - 768x1024 px. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Default-Portrait.png).
-* Default-Portrait@2x.png: splash screen on iPad Retinain portrait mode - 1536x2048 px. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Default-Portrait@2x.png).
+* Default-Portrait@2x.png: splash screen on iPad Retina in portrait mode - 1536x2048 px. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Default-Portrait@2x.png).
 
  
 
 ### Generic cover
 
-The generic cover is used inside the newsstand icon, and on the App Store. It needs to be provided in 2 sizes:
+The generic cover is used inside the Newsstand icon, and on the App Store. It needs to be provided in 2 sizes:
 
-* generic.png: 300 px in larger dimension. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/generic.png).
-
-* generic-512@2x.png: 1024 px in larger dimension [Example](https://raw.github.com/libreliodev/iOS/master/Wind/generic-512@2x.png).
+* generic.png: 300 px in larger dimension. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/wind-generic.png).
+* generic-512@2x.png: 1024 px in larger dimension.
  
 
 ### Grid background

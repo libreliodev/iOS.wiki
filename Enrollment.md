@@ -2,6 +2,6 @@ You must be registered as a developer in order to submit your app to the App Sto
 
 Instructions are provided on the [Apple Developer site](https://developer.apple.com/programs/start/standard/). The cost is $99/year. It may take up to 4-5 weeks to complete the registration process.
 
-Once you are registered, if neeeded, you can invite Librelio on the Member Center + iTunes Connect.
+Once you are registered, if you are using Librelio's paid plans, you need to invite Librelio on the Member Center + iTunes Connect.
 * Go to https://developer.apple.com/membercenter/index.action#invitations, and invite [YourCompanyName]@librelio.com as Admin
 * Go to iTunes Connect, select Manage Users, choose iTunes "iTunes Connect User", then enter  [YourCompanyName]@librelio.com, then select admin and send invite
