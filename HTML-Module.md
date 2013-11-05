@@ -15,7 +15,7 @@ To display a web site or html page inside the document, use warect=self, for exa
 
 _Site displayed inside a document:_
 
-   http://www.site.com?warect=self
+    http://www.site.com?warect=self
  
 _Local html page displayed inside document:_
 
