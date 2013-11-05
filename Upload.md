@@ -45,4 +45,19 @@ The following elements need to be entered for each new issue:
 * Filename: name of the issue and containing directory, for example wind_371/wind_371_.pdf 
 * IssueDate: date of publication, under the form YY-MM-DDDD
 * Description (optional) : description of the issue
+
+
+### Declaration
+
+In [iTunes Connect](https://itunesconnect.apple.com/), enter a new "Consumable" in App purchase .
+
+The product id should be entered under the form:
+
+    com.[Company].[App].[Issue] 
+    
+for example 
+
+    com.niveales.grandsreportages.grandsreportages_352
+
+
  
