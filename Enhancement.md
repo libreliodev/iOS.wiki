@@ -1,4 +1,12 @@
-PDF documents can be enhanced using links; the syntax is the same as regular internet links, with specificities described below.
+PDF documents can be enhanced using links; the syntax is the same as regular internet links, with specificities described below. There are several modules available:
+
+* [Audio Module](Audio Module)
+* [HTML Module](Audio Module)
+* [In App Module](In App Module)
+* [Map Module](Map Module)
+* [PDF Module](PDF Module)
+* [Slide Show Module](Slide Show Module)
+* [Video Module](Video Module)
 
 ### Adding arguments
 
