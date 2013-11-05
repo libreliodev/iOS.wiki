@@ -38,7 +38,7 @@ warect=self: display inside the document (in zone specified by link area)
  
 For example, full screen video: :
 
-   http://www.site.com/mavideo.mp4?warect=full
+    http://www.site.com/mavideo.mp4?warect=full
  
 
 ### Autoplay or not 
