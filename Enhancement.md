@@ -5,11 +5,11 @@ PDF documents can be enhanced using links; the syntax is the same as regular int
 It is possible to specify specific settings using arguments after the link, for example :
 
 
- http://www.site.com/page.html?warect=self 
+    http://www.site.com/page.html?warect=self
  
 If several arguments are needed they should be separated by the & sign, for example with warect=self, et waplay=auto, the link should be:
 
- http://www.site.com/page.html?warect=self&waplay=auto
+    http://www.site.com/page.html?warect=self&waplay=auto
  
 
 #### Important:
@@ -25,7 +25,7 @@ To specify a link with a local file, use the prefix http://localhost
 
 For example, link to a local video:
 
- http://localhost/myvideo.mp4
+    http://localhost/myvideo.mp4
  
 
 ### Full screen or not 
@@ -38,7 +38,7 @@ warect=self: display inside the document (in zone specified by link area)
  
 For example, full screen video: :
 
- http://www.site.com/mavideo.mp4?warect=full
+   http://www.site.com/mavideo.mp4?warect=full
  
 
 ### Autoplay or not 
@@ -51,5 +51,5 @@ If it is needed to launch the module without user action, use the waplay argumen
  
 For exemple, video with autoplay: :
 
- http://localhost/myvideo.mov?waplay=auto
+    http://localhost/myvideo.mov?waplay=auto
  
