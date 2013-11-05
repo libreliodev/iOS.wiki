@@ -23,7 +23,7 @@ For example:
 
 _Buy magazine Mymag, issued of feb 10th, 2012:_
 
-buy://localhost/magazine252_.pdf?watitle=Mymag&wasubtitle=March+2012+Issue&wadate=10-02-2012
+    buy://localhost/magazine252_.pdf?watitle=Mymag&wasubtitle=March+2012+Issue&wadate=10-02-2012
 
  
  
