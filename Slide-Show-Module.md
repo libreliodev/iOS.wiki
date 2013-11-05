@@ -87,7 +87,7 @@ When the photos do not fill all the module area, they are displayed on a black b
 
 For example:
 
-_10 photo slide show, autoplay, 2 s between each photo, white background_
+_10 photo slide show, autoplay, 2 s between each photo, white background:_
 
     http://localhost/nomphoto_10.png?waplay=auto&wadelay=2000&wabgcolor=white
  
