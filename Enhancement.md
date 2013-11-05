@@ -15,7 +15,7 @@ If several arguments are needed they should be separated by the & sign, for exam
 #### Important:
 
 If the original link already contains a ?, don't add a second one
-If the link is under the form http://www.site;com, add a "/" and a "?"
+If the link is under the form http://www.site.com, add a "/" and a "?"
 
 ### Distant or local files
 
