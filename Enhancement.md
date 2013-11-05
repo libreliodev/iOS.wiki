@@ -49,7 +49,7 @@ If it is needed to launch the module without user action, use the waplay argumen
 
 * waplay=auto: the module launches automatically. 
  
-For exemple, video with autoplay: :
+For example, video with autoplay: :
 
     http://localhost/myvideo.mov?waplay=auto
  
