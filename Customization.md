@@ -1,4 +1,5 @@
-### Launcher Icon
+### Preparing the customized graphic elements
+#### Launcher Icon
 
 The app launcher icon needs to be provided in 9 different sizes:
 
@@ -12,7 +13,7 @@ The app launcher icon needs to be provided in 9 different sizes:
 * Icon-512.png: 512x512 px. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Icon-512.png).
 * Icon-512@2x.png: 1024x1024 px.[Example](https://raw.github.com/libreliodev/iOS/master/Wind/Icon-512@2x.png).
 
-### Splash Screen
+#### Splash Screen
 
 The splash screen appears briefly when the app is launched. It needs to be provided in 7 versions:
 
@@ -26,7 +27,7 @@ The splash screen appears briefly when the app is launched. It needs to be provi
 
  
 
-### Generic cover
+#### Generic cover
 
 The generic cover is used inside the Newsstand icon, and on the App Store. It needs to be provided in 2 sizes:
 
@@ -34,8 +35,11 @@ The generic cover is used inside the Newsstand icon, and on the App Store. It ne
 * generic-512@2x.png: 1024 px in larger dimension.
  
 
-### Grid background
+#### Grid background
 
 The  grid background needs to be provided in 1024x1024 size, and named  Magazines_background.png. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Magazines_background.png).
+
+
+### Building the customized app
 
  
