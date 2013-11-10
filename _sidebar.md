@@ -6,7 +6,7 @@
     * [Video Module](https://github.com/libreliodev/iOS/wiki/Video_Module)
     * [Slide Show Module](https://github.com/libreliodev/iOS/wiki/Slide_Show_Module)
     * [Audio Module](https://github.com/libreliodev/iOS/wiki/Audio_Module)
-    * [HTML Module]https://github.com/libreliodev/iOS/wiki/HTML_Module)
+    * [HTML Module](https://github.com/libreliodev/iOS/wiki/HTML_Module)
     * [PDF Module](https://github.com/libreliodev/iOS/wiki/PDF_Module)
     * [In App Module](https://github.com/libreliodev/iOS/wiki/In_App_Module)
     * [Map Module](https://github.com/libreliodev/iOS/wiki/Map_Module)
