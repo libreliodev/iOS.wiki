@@ -5,7 +5,6 @@ Here are a few examples of apps powered by Librelio
 
 * [Wind](http://itunes.apple.com/fr/app/wind-magazine/id433594605?mt=8)
 * [Actives](http://itunes.apple.com/fr/app/actives/id492542205?mt=8)
-* [Horizons Monde](http://itunes.apple.com/fr/app/magazine-horizons-monde/id413850932?mt=8)
 * [Skieur](http://itunes.apple.com/fr/app/skieur-mag/id467371559?mt=8)
 * [Snowsurf](http://itunes.apple.com/fr/app/snowsurf/id467376196?mt=8)
 * [Trek](http://itunes.apple.com/fr/app/trek/id427790504?mt=8)
