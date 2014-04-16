@@ -1,4 +1,4 @@
-All publications and assets need to be uploaded to our  server (if you are using Librelio's paid plans), or to a server you will need to set up if you are using the community plan.
+All publications and assets need to be uploaded to our  server (if you are using Librelio's Developer or Publisher [plans](http://www.librelio.com/#pricing) ), or to a server you will need to set up otherwise.
 
 ### Directories
 

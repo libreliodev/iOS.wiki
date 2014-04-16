@@ -21,7 +21,7 @@ If you want your app to be a Newsstand app, you need to create at least one auto
 * com.clientname.magazinename.YearlySubscription: yearly subscription
 * com.clientname.magazinename.FreeSubscription: free subscription
 
-If  you are using Librelio's paid plans, you do not need to set up your own server to handle subscriptions; otherwise, you need to do so.
+If  you are using Librelio's Developer or Publisher [plans](http://www.librelio.com/#pricing), you do not need to set up your own server to handle subscriptions; otherwise, you need to do so.
 
 In your app description, pursuant to Apple's instructions,  you need to "clearly and conspicuously disclose to users the following information regarding your auto-renewing subscription":
 * Title of publication or service
@@ -38,7 +38,7 @@ In your app description, pursuant to Apple's instructions,  you need to "clearly
 
 ### Setting up the Atom feed for Newsstand
 
-If  you are using Librelio's paid plans, an URL can be entered in the Newsstand section of iTunes Connect, which permits automatic update of covers in the App Store. The URL should be entered as follows:
+If  you are using Librelio's Librelio's Developer or Publisher [plans](http://www.librelio.com/#pricing), an URL can be entered in the Newsstand section of iTunes Connect, which permits automatic update of covers in the App Store. The URL should be entered as follows:
 * http://newsstand.librelio.com/newsstand/rss.php?app=magazinename&client=appname , for example:
 http://newsstand.librelio.com/newsstand/rss.php?app=bigbike&client=niveales
 
