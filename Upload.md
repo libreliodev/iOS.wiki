@@ -48,7 +48,7 @@ The following elements need to be entered for each new issue:
 
 * Title: issue title (for example Wind 367)
 * Subtitle: issue subtitle (for example Summer 2012)
-* Filename: name of the issue and containing directory, for example wind_371/wind_371_.pdf 
+* FileName: name of the issue and containing directory, for example wind_371/wind_371_.pdf 
 * IssueDate: date of publication, under the form YY-MM-DDDD
 * Description (optional) : description of the issue
 
