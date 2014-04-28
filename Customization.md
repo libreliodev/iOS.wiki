@@ -37,6 +37,8 @@ The generic cover is used inside the Newsstand icon, and on the App Store. It ne
 
 #### Grid background
 
-The  grid background needs to be provided in 1024x1024 size, and named  Magazines_background.png. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Magazines_background.png).
+The  grid background needs to be provided in 1024x1024 size, and named  Magazines_background.png. It is advised to use a dark background, otherwise the title and subtitle of the magazines (in white color) will not be visible. 
+
+[Example](https://raw.github.com/libreliodev/iOS/master/Wind/Magazines_background.png).
 
 
