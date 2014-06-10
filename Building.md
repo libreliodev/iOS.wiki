@@ -3,7 +3,7 @@ In order to test, you can use the Wind target.
 
 ### Building a customized app
 The customized app can be built by replacing the contents of the Wind directory by customized graphic elements and settings.
-There are 2 important plist files:
+There are 3 important plist files:
 - Application.plist is the standard info.plist found in standard projects, as documented in the [Apple Documentation](https://developer.apple.com/library/ios/documentation/general/Reference/InfoPlistKeyReference/Articles/AboutInformationPropertyListFiles.html)
 - Application_.plist is a Librelio specific plist, which can contain the following values:
  - AppId: the ID on the App Store. If this key is present, the "Rate This App" feature will be activated, if the key is omitted, it will not
@@ -11,3 +11,4 @@ There are 2 important plist files:
  - GoogleAnalyticsCode: the Google Analytics Code used for tracking
  - SharedSecret: a code that can be generated on iTunes Connect, required for In App subscriptinod
  - Splash: the code of the service used to manage [interstitials](https://github.com/libreliodev/iOS/wiki/Interstitial) 
+- Tabs.plist is another Librelio specific plist, that defines the tabs displayed at the root level of the app. 
