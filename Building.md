@@ -12,3 +12,5 @@ There are 3 important plist files:
  - SharedSecret: a code that can be generated on iTunes Connect, required for In App subscriptinod
  - Splash: the code of the service used to manage [interstitials](https://github.com/libreliodev/iOS/wiki/Interstitial) 
 - Tabs.plist is another Librelio specific plist, that defines the tabs displayed at the root level of the app. 
+
+It's also possible to override the default translation files by adding [languagecode].lproj/Application.strings files to the app's resources (see https://github.com/libreliodev/iOS/issues/72)
