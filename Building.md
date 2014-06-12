@@ -9,7 +9,7 @@ There are 3 important plist files:
  - AppId: the ID on the App Store. If this key is present, the "Rate This App" feature will be activated, if the key is omitted, it will not
  - CodeService or UserService: the code of the service used to manage subscribers. Requires Librelio's Developer or Publisher [plans](http://www.librelio.com/#pricing)
  - GoogleAnalyticsCode: the Google Analytics Code used for tracking
- - SharedSecret: a code that can be generated on iTunes Connect, required for In App subscriptinod
+ - SharedSecret: a code that can be generated on iTunes Connect, required for In App subscriptions
  - Splash: the code of the service used to manage [interstitials](https://github.com/libreliodev/iOS/wiki/Interstitial) 
 - Tabs.plist is another Librelio specific plist, that defines the tabs displayed at the root level of the app. 
 
