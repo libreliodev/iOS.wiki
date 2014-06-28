@@ -5,11 +5,11 @@ Here are a few examples of apps powered by Librelio
 
 * [Wind](http://itunes.apple.com/fr/app/wind-magazine/id433594605?mt=8)
 * [Actives](http://itunes.apple.com/fr/app/actives/id492542205?mt=8)
-* [Skieur](http://itunes.apple.com/fr/app/skieur-mag/id467371559?mt=8)
-* [Snowsurf](http://itunes.apple.com/fr/app/snowsurf/id467376196?mt=8)
+* [Vertical](https://itunes.apple.com/en/app/vertical/id431631593?mt=8)
+* [Cheval magazine](https://itunes.apple.com/fr/app/cheval-magazine/id727618775?mt=8)
 * [Trek](http://itunes.apple.com/fr/app/trek/id427790504?mt=8)
 * [Grands Reportages](http://itunes.apple.com/fr/app/grands-reportages/id426095993?mt=8)
-* [Eco des Pays de Savoie](http://itunes.apple.com/fr/app/eco-des-pays-savoie-edition/id487225455?mt=8)
+* [IBDFAM](https://itunes.apple.com/br/app/revista-informativa-ibdfam/id889174387?mt=8)
 
 
 
