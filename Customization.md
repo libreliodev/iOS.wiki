@@ -15,7 +15,7 @@ The app launcher icon needs to be provided in 9 different sizes:
 
 #### Splash Screen
 
-The splash screen appears briefly when the app is launched. It needs to be provided in 7 versions:
+The splash screen appears briefly when the app is launched. It needs to be provided in 10 versions:
 
 * Default.png: splash screen on iPhone 3 - 320x480 px. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Default.png).
 * Default@2x.png: splash screen on iPhone 4 retina - 640x960 px.  [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Default@2x.png).
@@ -24,6 +24,9 @@ The splash screen appears briefly when the app is launched. It needs to be provi
 * Default-Landscape@2x.png: splash screen on iPad Retina in landscape mode - 2048x1536 px. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Default-Landscape@2x.png).
 * Default-Portrait.png: splash screen on iPad in portrait mode - 768x1024 px. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Default-Portrait.png).
 * Default-Portrait@2x.png: splash screen on iPad Retina in portrait mode - 1536x2048 px. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Default-Portrait@2x.png).
+* Default-736h@3x.png: splash screen on iPhone with Retina HD 5.5 - 1242×2208 px
+* Default-Landscape@3x.png: splash screen on iPhone with Retina HD 5.5 2208×1242 px
+* Default-667h@2x.png: splash screen on iPhone with Retina HD 4.7 750×1334 px
 
  
 
@@ -40,5 +43,4 @@ The generic cover is used inside the Newsstand icon, and on the App Store. It ne
 The  grid background needs to be provided in 1024x1024 size, and named  Magazines_background.png. It is advised to use a dark background, otherwise the title and subtitle of the magazines (in white color) will not be visible. 
 
 [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Magazines_background.png).
-
 
