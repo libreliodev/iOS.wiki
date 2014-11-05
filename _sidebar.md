@@ -1,6 +1,8 @@
 * [Home](https://github.com/libreliodev/iOS/wiki)
 * [Enrollment](https://github.com/libreliodev/iOS/wiki/Enrollment)
 * [Customization](https://github.com/libreliodev/iOS/wiki/Customization)
+    * [Graphic Customization](https://github.com/libreliodev/iOS/wiki/Graphic-Customization)
+    * [Tabs Customization](https://github.com/libreliodev/iOS/wiki/Tabs-Customization)
 * [Building](https://github.com/libreliodev/iOS/wiki/Building)
 * [Submission](https://github.com/libreliodev/iOS/wiki/Submission)
 * [Enhancement](https://github.com/libreliodev/iOS/wiki/Enhancement)
