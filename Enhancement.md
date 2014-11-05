@@ -1,4 +1,4 @@
-PDF documents can be enhanced using links; the syntax is the same as regular internet links, with specificities described below. There are several modules available:
+PDF documents can be enhanced using links; the syntax is the same as regular internet links, with specificities described below. Such internet links can be added to pdf files using various software, including [Acrobat Pro](http://www.adobe.com/fr/products/acrobatpro.html). There are several modules available:
 
 * [Audio Module](Audio Module)
 * [HTML Module](Audio Module)
