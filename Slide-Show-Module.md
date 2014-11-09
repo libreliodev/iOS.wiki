@@ -89,5 +89,5 @@ For example:
 
 _10 photo slide show, autoplay, 2 s between each photo, white background:_
 
-    http://localhost/nomphoto_10.png?waplay=auto&wadelay=2000&wabgcolor=white
+    http://localhost/nomphoto_10.png?waplay=auto&wadelay=2000&wabgcolor=White
  
