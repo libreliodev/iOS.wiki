@@ -82,7 +82,7 @@ _10 photo slide show, autoplay, 2 s between each photo:_
 
 When the photos do not fill all the module area, they are displayed on a black bachground. It is nevertheless possible to use another color using the argument wabgcolor:
 
-* wabgcolor=white: photos are displayed on a white background
+* wabgcolor=White: photos are displayed on a white background
  
 
 For example:
