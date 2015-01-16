@@ -8,6 +8,9 @@ In order to create the app:
 * then follow the easy instructions
  
 
+### Adding shared secret for subscriptions
+
+If your app features subscriptions (and only in this case), you need to add the "Shared Secret" code to your app. This "Shared Secret" can be generated or viewed in the "In App Purchases" section of your app on iTunes Connect. This shared secret needs to be entered in [Application_.plist](https://github.com/libreliodev/iOS/wiki/Building).
 
 
 
@@ -41,4 +44,3 @@ In your app description, pursuant to Apple's instructions,  you need to "clearly
 If  you are using Librelio's Librelio's Developer or Publisher [plans](http://www.librelio.com/#pricing), an URL can be entered in the Newsstand section of iTunes Connect, which permits automatic update of covers in the App Store. The URL should be entered as follows:
 * http://newsstand.librelio.com/newsstand/rss.php?app=magazinename&client=appname , for example:
 http://newsstand.librelio.com/newsstand/rss.php?app=bigbike&client=niveales
-
