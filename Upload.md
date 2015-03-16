@@ -16,7 +16,7 @@ The product id should be entered under the form:
     
 for example 
 
-    com.niveales.grandsreportages.grandsreportages_352
+    com.publisher.magazine.issue_20141015
 
 
  
