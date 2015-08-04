@@ -5,5 +5,4 @@
 * [Submission](https://github.com/libreliodev/iOS/wiki/Submission)
 * [Enhancement](https://github.com/libreliodev/iOS/wiki/Enhancement)
 * [Upload](https://github.com/libreliodev/iOS/wiki/Upload)
-* [Interstitial](https://github.com/libreliodev/iOS/wiki/Interstitial)
 * [Tracking](https://github.com/libreliodev/iOS/wiki/Tracking)
