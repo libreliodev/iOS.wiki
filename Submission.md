@@ -1,11 +1,16 @@
 ### Creating a new app
 
-New iOS apps are submitted on [iTunes Connect](https://itunesconnect.apple.com/)  . 
+#### 1- Generation of certificates and provisioning profiles
 
-In order to create the app:
+* In Certificates, Identifiers & Profiles, create a new app id, under the form com.[clientname].[appname]. Use the same name as on the S3 server. Enable push notifications
+* Create a push Production SSL Certificate. Export the certificate to .p12 format and send it to Librelio
+* Add an iOS Provisioning Profile for distribution
 
-* clic on "Manage Your Apps" then "Add New App"
-* then follow the easy instructions
+#### 2- Submission to the App Store
+
+Log in to [iTunes Connect](https://itunesconnect.apple.com/)  . 
+
+Clic on "Manage Your Apps" then "Add New App", then follow the easy instructions
  
 
 ### Adding shared secret for subscriptions
