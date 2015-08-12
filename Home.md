@@ -2,7 +2,7 @@ The Librelio platform provides a simple solution to publish your app on the App 
 
 ## Examples
 Here are a few examples of apps powered by Librelio
-
+* [Numéro magazine](https://itunes.apple.com/us/app/numero/id521637205?mt=8)
 * [Wind](http://itunes.apple.com/fr/app/wind-magazine/id433594605?mt=8)
 * [Actives](http://itunes.apple.com/fr/app/actives/id492542205?mt=8)
 * [Vertical](https://itunes.apple.com/en/app/vertical/id431631593?mt=8)
