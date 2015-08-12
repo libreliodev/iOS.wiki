@@ -46,7 +46,7 @@ The generic cover is used inside the Newsstand icon, and on the App Store. It ne
 
 #### Kiosk screen
 
-In the basic customization option, it is only possible to change the background of the Kiosk screen. It is advised to use a dark background, otherwise the title and subtitle of the magazines (in white color) will not be visible. 
+In the basic customization option, it is only possible to change the background of the [kiosk screen](https://raw.githubusercontent.com/wiki/libreliodev/iOS/KioskBasic-Portrait.png). It is advised to use a dark background, otherwise the title and subtitle of the magazines (in white color) will not be visible. 
 
 The  grid background needs to be provided in 1  size:
 
