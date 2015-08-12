@@ -21,7 +21,24 @@ This view includes 3 subviews:
 - A grid view which displays all other covers in smaller size
 - A modal view, which appears over the grid view when a small cover is tapped, and displays a large cover and additional info and buttons.
 
-These subviews include different graphic elements, which are either optional or required (marked with (*))
+These subviews include different graphic elements, which are either optional or required (marked in bold below). The size, position, font, and color of all these elements is customizable. Here is a list of all avaialable graphic elements:
+* **Covers**
+* Texts
+ * Title
+ * Subtitle
+* Buttons
+ * **Preview**
+ * **Download**
+ * **Read**
+ * Subscribe
+ * Subscribe for 1 month
+ * Subscribe for 6 months
+ * Subscribe for 1 year
+* Banner (can be managed via DoubleClick)
+
+
+ 
+
 
 
 ### Preparing the comps and customized graphic elements
