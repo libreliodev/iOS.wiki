@@ -1,6 +1,7 @@
+###Understanding customization options
+
 In addition to the standard customization elements described [here](https://github.com/libreliodev/iOS/wiki/Customization), it's possible to customize additional elements, and give the app a really distinctive design.
 
-###Understanding customization options
 
 #### Tab bar
 
@@ -17,6 +18,8 @@ This view includes 3 subviews:
 - A header view which appears at the top, and may include the latest cover in larger size
 - A grid view which displays all other covers in smaller size
 - A modal view, which appears over the grid view when a small cover is tapped, and displays a large cover and additional info and buttons.
+
+These subviews include different graphic elements, which are either optional or required (marked with (*))
 
 
 
