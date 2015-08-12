@@ -21,7 +21,7 @@ This view includes 3 subviews:
 - A grid view which displays all other covers in smaller size
 - A modal view, which appears over the grid view when a small cover is tapped, and displays a large cover and additional info and buttons.
 
-These subviews include different graphic elements, which are either optional or required (marked in bold below). The size, position, font, and color of all these elements is customizable. Here is a list of all avaialable graphic elements:
+These subviews include different graphic elements, which are either optional or required (marked in bold below). The size, position, font, and color of all these elements is customizable. Here is a list of all available graphic elements:
 * **Covers**
 * Texts
  * Title
@@ -37,15 +37,31 @@ These subviews include different graphic elements, which are either optional or 
 * Banner (can be managed via DoubleClick)
 
 
- 
-
-
 
 ### Preparing the comps and customized graphic elements
 
 #### Tab bar
 
 Specific icons should be provided in 3 sizes:
-- `iconxxx.png`: 28x28. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/icon.png)
-- `iconxxx@2x.png`: 56x56. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/icon@2x.png)
-- `iconxxx@3x.png`: 84x84. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/icon@3x.png) 
+- `iconxxx.png`: 28x28. [Example](https://raw.githubusercontent.com/wiki/libreliodev/iOS/icon.png)
+- `iconxxx@2x.png`: 56x56. [Example](https://raw.githubusercontent.com/wiki/libreliodev/iOS/icon@2x.png)
+- `iconxxx@3x.png`: 84x84. [Example](https://raw.githubusercontent.com/wiki/libreliodev/iOS/icon@3x.png) 
+
+#### Kiosk view
+
+Comps need to be prepared so that Librelio or the developer of your choice customizes this view. 3 comps are needed, each in 4 versions:
+- Header
+ - iPad portrait. [Example](https://raw.githubusercontent.com/wiki/libreliodev/iOS/KioskHeader-Portrait.png)
+ - iPad landscape. [Example](https://raw.githubusercontent.com/wiki/libreliodev/iOS/KioskHeader-Landscape.png)
+ - iPhone portrait. [Example](https://raw.githubusercontent.com/wiki/libreliodev/iOS/KioskHeader-667h@2x.png)
+ - iPhone landscape. [Example](https://raw.githubusercontent.com/wiki/libreliodev/iOS/KioskHeader-667w@2x.png)
+- Grid
+ - iPad portrait. [Example](https://raw.githubusercontent.com/wiki/libreliodev/iOS/KioskGrid-Portrait.png)
+ - iPad landscape. [Example](https://raw.githubusercontent.com/wiki/libreliodev/iOS/KioskGrid-Landscape.png)
+ - iPhone portrait. [Example](https://raw.githubusercontent.com/wiki/libreliodev/iOS/KioskGrid-667h@2x.png)
+ - iPhone landscape. [Example](https://raw.githubusercontent.com/wiki/libreliodev/iOS/KioskGrid-667w@2x.png)
+- Modal
+ - iPad portrait. [Example](https://raw.githubusercontent.com/wiki/libreliodev/iOS/KioskModal-Portrait.png)
+ - iPad landscape. [Example](https://raw.githubusercontent.com/wiki/libreliodev/iOS/KioskModal-Landscape.png)
+ - iPhone portrait. [Example](https://raw.githubusercontent.com/wiki/libreliodev/iOS/KioskModal-667h@2x.png)
+ - iPhone landscape. [Example](https://raw.githubusercontent.com/wiki/libreliodev/iOS/KioskModal-667w@2x.png)
