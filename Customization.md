@@ -1,3 +1,5 @@
+### Choosing between basic and advanced customization
+
 There are 2 options for the graphic customization of the app:
 - the basic customization, which is detailed below
 - the [advanced customization](https://github.com/libreliodev/iOS/wiki/Advanced-Customization), which makes it possible to give the app a really distinctive design. 
