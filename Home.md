@@ -15,7 +15,7 @@ Here are a few examples of apps powered by Librelio
 
 ## How it works
 
-### 1- Build your branded apps
+### 1- Build your customized apps
 What you need to do first is to build your customized app.
 
 Librelio offers an [open source client app](https://github.com/libreliodev/)</a> on each of the main mobile platforms, which you can use as a starting point. You can either choose a simple [graphic customization](https://github.com/libreliodev/iOS/wiki/Customization), or hire Librelio or a third party developer to make a more advanced customization, and add extra features. 
