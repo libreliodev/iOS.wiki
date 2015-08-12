@@ -1,3 +1,7 @@
+There are 2 options for the graphic customization of the app:
+- the basic customization, which is detailed below
+- the [advanced customization](https://github.com/libreliodev/iOS/wiki/Advanced-Customization), which makes it possible to give the app a really distinctive design. 
+
 ### Preparing the customized graphic elements
 #### Launcher Icon
 
@@ -44,4 +48,4 @@ In the basic customization option, it is only possible to change the background 
 
 The  grid background needs to be provided in 1  size:
 
-* `Magazines_background.png: 1024x1024 px. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Magazines_background.png).
+* `Magazines_background.png`: 1024x1024 px. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/Magazines_background.png).
