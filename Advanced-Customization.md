@@ -1,1 +1,22 @@
-In addition to 
+In addition to the standard customization elements described [here](https://github.com/libreliodev/iOS/wiki/Customization), it's possible to customize additional elements, and give the app a really distinctive design.
+
+###Understanding customization options
+
+#### Tab bar
+
+The tab bar appears at the bottom of almost all screens in the app. The size of this bar, as well as the size of the icons are not customizable. However, it's possible to customize:
+- the drawing of the icons
+- the color of the icons in different states (active or not)
+- the color of the background of the bar (which is blank by default)
+
+#### Kiosk view
+
+The kiosk view displays the magazine covers, and makes it possible to buy the magazines or read them. It includes a tab bar as the bottom, which can be customized as specified above.
+
+This view includes 3 subviews:
+- A header view which appears at the top, and may include the latest cover in larger size
+- A grid view which displays all other covers in smaller size
+- A modal view, which appears over the grid view when a small cover is tapped, and displays a large cover and additional info and buttons.
+
+
+
