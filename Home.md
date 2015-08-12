@@ -1,4 +1,4 @@
-The Librelio platform provides a simple solution to build and publish a customized app on the App Store, [Google Play](https://github.com/libreliodev/android/wiki/Submission), and [Windows Store](https://github.com/libreliodev/windows8/wiki/Submission).
+The Librelio platform provides a simple solution to build and publish a customized app on the [App Store](https://github.com/libreliodev/iOS/wiki/Submission), [Google Play](https://github.com/libreliodev/android/wiki/Submission), and [Windows Store](https://github.com/libreliodev/windows8/wiki/Submission).
 
 ## Examples
 Here are a few examples of apps powered by Librelio
