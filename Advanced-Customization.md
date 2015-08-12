@@ -1,4 +1,4 @@
-### Preparing the comps and customized graphic elements
+### Understanding customization options
 
 In addition to the standard customization elements described [here](https://github.com/libreliodev/iOS/wiki/Customization), it's possible to customize additional elements, and give the app a really distinctive design.
 
@@ -10,10 +10,7 @@ The tab bar appears at the bottom of almost all screens in the app. The size of 
 - the color of the icons in different states (active or not)
 - the color of the background of the bar (which is blank by default)
 
-Specific icons should be provided in 3 sizes:
-- `iconxxx.png`: 28x28. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/icon.png)
-- `iconxxx@2x.png`: 56x56. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/icon@2x.png)
-- `iconxxx@3x.png`: 84x84. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/icon@3x.png) 
+
 
 #### Kiosk view
 
@@ -27,3 +24,11 @@ This view includes 3 subviews:
 These subviews include different graphic elements, which are either optional or required (marked with (*))
 
 
+### Preparing the comps and customized graphic elements
+
+#### Tab bar
+
+Specific icons should be provided in 3 sizes:
+- `iconxxx.png`: 28x28. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/icon.png)
+- `iconxxx@2x.png`: 56x56. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/icon@2x.png)
+- `iconxxx@3x.png`: 84x84. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/icon@3x.png) 
