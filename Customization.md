@@ -35,7 +35,7 @@ The splash screen appears briefly when the app is launched. It needs to be provi
 The generic cover is used inside the Newsstand icon, and on the App Store. It needs to be provided in 2 sizes:
 
 * `generic.png`: 300 px in larger dimension. [Example](https://raw.github.com/libreliodev/iOS/master/Wind/wind-generic.png).
-* `generic-512@2x.png`: 1024 px in larger dimension.
+* `generic-512@2x.png`: 1024 px in larger dimension. [Example](https://raw.githubusercontent.com/wiki/libreliodev/iOS/generic-512@2x.png)
  
 
 #### Grid background
