@@ -2,3 +2,5 @@ In order to perform an [advanced customization](https://github.com/libreliodev/i
 * [WAGridCell.xib](https://github.com/libreliodev/iOS/blob/master/Classes/WAGridCell.xib)
 * [WAGridHeader.xib](https://github.com/libreliodev/iOS/blob/master/Classes/WAGridHeader.xib)
 * [WAGridModal.xib](https://github.com/libreliodev/iOS/blob/master/Classes/WAGridModal.xib)
+
+Some example of advanced customization are available in [this private repository](https://github.com/libreliodev/client-customizations/tree/master/num/iOS).
