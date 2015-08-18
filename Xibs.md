@@ -4,3 +4,7 @@ In order to perform an [advanced customization](https://github.com/libreliodev/i
 * [WAGridModal.xib](https://github.com/libreliodev/iOS/blob/master/Classes/WAGridModal.xib)
 
 Some example of advanced customization are available in [this private repository](https://github.com/libreliodev/client-customizations/tree/master/num/iOS).
+
+
+### Adding fixed elements
+In order to add fixed elements, always use a *negative tag*
