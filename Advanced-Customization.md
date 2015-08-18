@@ -49,7 +49,7 @@ Specific icons should be provided in 3 sizes:
 
 #### Kiosk view
 
-Comps need to be prepared so that Librelio or the developer of your choice customizes this view. 3 comps are needed, each in 4 versions:
+Comps need to be prepared so that Librelio or the developer of your choice customizes this view, with these [technical instructions](https://github.com/libreliodev/iOS/wiki/Xibs). 3 comps are needed, each in 4 versions:
 - Header
  - iPad portrait. [Example](https://raw.githubusercontent.com/wiki/libreliodev/iOS/KioskHeader-Portrait.png)
  - iPad landscape. [Example](https://raw.githubusercontent.com/wiki/libreliodev/iOS/KioskHeader-Landscape.png)
