@@ -8,3 +8,6 @@ Some example of advanced customization are available in [this private repository
 
 ### Adding fixed elements
 In order to add fixed elements, always use a **negative tag**
+
+### Adding variable and/or interactive elements
+Variable and/or interactive elements can be added using a tag corresponding to [this Enum](https://github.com/libreliodev/iOS/blob/master/Classes/WAParserProtocol.h#L31)
