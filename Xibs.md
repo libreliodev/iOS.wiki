@@ -6,7 +6,7 @@ In order to perform an [advanced customization](https://github.com/libreliodev/i
 Some example of advanced customization are available in [this private repository](https://github.com/libreliodev/client-customizations/tree/master/num/iOS).
 
 ### Using specific xibs, depending on size and orientation
-Standard iOS prefixes can be added to the name of the xib to have specific versions depending on size and orientation, for example `WAGridHeader-Landscape~ipad.nib`
+Standard iOS prefixes can be added to the name of the xib to have specific versions depending on size and orientation, for example `WAGridHeader-Landscape~ipad.xib`
 
 
 ### Adding fixed elements
