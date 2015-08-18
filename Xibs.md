@@ -7,4 +7,4 @@ Some example of advanced customization are available in [this private repository
 
 
 ### Adding fixed elements
-In order to add fixed elements, always use a *negative tag*
+In order to add fixed elements, always use a **negative tag**
