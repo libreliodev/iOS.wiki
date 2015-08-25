@@ -2,9 +2,9 @@
 
 #### 1- Generation of certificates and provisioning profiles
 
-* In Certificates, Identifiers & Profiles, create a new app id, under the form `com.[clientname].[appname]`. Use the same name as on the S3 server. Enable push notifications
-* Create a push Production SSL Certificate. Export the certificate to .p12 format and send it to Librelio
-* Add an iOS Provisioning Profile for distribution
+* In Certificates, Identifiers & Profiles, create a new app id, under the form `com.[clientname].[appname]`. Use the same name as on the S3 server. Enable push notifications.
+* Create a push Production SSL Certificate. If you are using Librelio's paid [plans](http://www.librelio.com/#pricing), export the certificate to .p12 format and send it to Librelio.
+* Add an iOS Provisioning Profile for distribution.
 
 #### 2- Submission to the App Store
 
