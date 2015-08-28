@@ -8,9 +8,11 @@ There are 3 important plist files:
 - Application_.plist is a Librelio specific plist, which can contain the following values:
  - AppId: the ID on the App Store. If this key is present, the "Rate This App" feature will be activated, if the key is omitted, it will not
  - CodeService or UserService: the code of the service used to manage subscribers. Requires Librelio's Developer or Publisher [plans](http://www.librelio.com/#pricing)
+ - DFPPrefix: the [DFP](https://github.com/libreliodev/google/wiki/DFP) code of the publisher (or Librelio's), followed by _[publisher]_[app], for example `/166877488/numero_numero_`
  - GoogleAnalyticsCode: the Google Analytics Code used for tracking
+ - Languages: if the app contains several languages, list of languages separated by comma, for example `gb,fr,it,de,cn,es
  - SharedSecret: a code that can be generated on iTunes Connect, required for In App subscriptions
- - Splash: the code of the service used to manage [interstitials](https://github.com/libreliodev/iOS/wiki/Interstitial) 
+ - Splash: Deprecated 
 - Tabs.plist is another Librelio specific plist, that defines the tabs displayed at the root level of the app. You can add as many tabs as you want in the app, by adding items in the root array of this plist, for example
  - `Magazines.plist?waupdate=30`:  displays the magazines grid view 
  - `file://localhost/`: displays the list of downloaded magazines
