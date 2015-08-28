@@ -13,7 +13,7 @@ There are 3 important plist files:
  - CodeService or UserService: the code of the service used to manage subscribers. Requires Librelio's Developer or Publisher [plans](http://www.librelio.com/#pricing)
  - DfpPrefix: the [DFP](https://github.com/libreliodev/google/wiki/DFP) code of the publisher (or Librelio's), followed by `_[client]_[app]`, for example `/166877488/numero_numero_`
  - GoogleAnalyticsCode: the Google Analytics Code used for tracking
- - Languages: if the app contains several languages, list of languages separated by comma, for example `gb,fr,it,de,cn,es
+ - Languages: if the app contains several languages, list of languages separated by comma, for example `gb,fr,it,de,cn,es`
  - LibrelioClientId and LibrelioAppId: when the app id is not in the standard for com.[client].[app], these keys contain the client id and app id
  - SharedSecret: a code that can be generated on iTunes Connect, required for In App subscriptions
  - Splash: Deprecated 
