@@ -11,7 +11,7 @@ There are 3 important plist files:
  - CachePrices: if the value of this key is Yes (string), the app will cache app store prices
  - DownloadNewstandCovers: if the value of this key is Yes (string), the app will download Newsstand covers
  - CodeService or UserService: the code of the service used to manage subscribers. Requires Librelio's Developer or Publisher [plans](http://www.librelio.com/#pricing)
- - DfpPrefix: the [DFP](https://github.com/libreliodev/google/wiki/DFP) code of the publisher (or Librelio's), followed by _[client]_[app], for example `/166877488/numero_numero_`
+ - DfpPrefix: the [DFP](https://github.com/libreliodev/google/wiki/DFP) code of the publisher (or Librelio's), followed by `_[client]_[app]`, for example `/166877488/numero_numero_`
  - GoogleAnalyticsCode: the Google Analytics Code used for tracking
  - Languages: if the app contains several languages, list of languages separated by comma, for example `gb,fr,it,de,cn,es
  - LibrelioClientId and LibrelioAppId: when the app id is not in the standard for com.[client].[app], these keys contain the client id and app id
