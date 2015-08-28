@@ -15,7 +15,7 @@ There are 3 important plist files:
  - `GoogleAnalyticsCode`: the Google Analytics Code used for tracking
  - `Languages`: if the app contains several languages, list of languages separated by comma, for example `gb,fr,it,de,cn,es`
  - `LibrelioClientId` and `LibrelioAppId`: when the app id is not in the standard for com.[client].[app], these keys contain the client id and app id
- - `SpecificAppStoreIDs: a dictionary containing [properly named issues](https://github.com/libreliodev/php-sdk/wiki/Upload) and their correspondance with legacy names
+ - `SpecificAppStoreIDs`: a dictionary containing [properly named issues](https://github.com/libreliodev/php-sdk/wiki/Upload) and their correspondance with legacy names
  - `SharedSecret`: a code that can be generated on iTunes Connect, required for In App subscriptions
  - `Splash`: Deprecated 
 - `Tabs.plist` is another Librelio specific plist, that defines the tabs displayed at the root level of the app. You can add as many tabs as you want in the app, by adding items in the root array of this plist, for example
