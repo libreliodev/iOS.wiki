@@ -47,7 +47,7 @@ The generic cover is used inside the Newsstand icon, and on the App Store. It ne
 * `generic-512@2x.png`: 1024 px in larger dimension. [Example](https://raw.githubusercontent.com/wiki/libreliodev/iOS/generic-512@2x.png)
  
 
-#### Kiosk screen
+##### Kiosk screen
 
 In the basic customization option, it is only possible to change the background of the [kiosk screen](https://raw.githubusercontent.com/wiki/libreliodev/iOS/KioskBasic-Portrait.png). It is advised to use a dark background, otherwise the title and subtitle of the magazines (in white color) will not be visible. 
 
