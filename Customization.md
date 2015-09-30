@@ -57,11 +57,11 @@ The background needs to be provided in 1  size:
 
 ### Other Customizations
 There are 3 important plist files:
-- `Application.plist` is the standard info.plist found in standard projects, as documented in the [Apple Documentation(https://developer.apple.com/library/ios/documentation/general/Reference/InfoPlistKeyReference/Articles/AboutInformationPropertyListFiles.html). An example of `Application.plist`file as required by the app is avaialable in the [Resources/Wind folder in this repository](https://github.com/libreliodev/iOS/blob/master/Wind/Application.plist). You only need to change the following keys:
+- `Application.plist` is the standard info.plist found in standard projects, as documented in the [Apple Documentation](https://developer.apple.com/library/ios/documentation/general/Reference/InfoPlistKeyReference/Articles/AboutInformationPropertyListFiles.html). An example of `Application.plist`file as required by the app is available in the [Resources/Wind folder in this repository](https://github.com/libreliodev/iOS/blob/master/Wind/Application.plist). You only need to change the following keys:
  - `CFBundleIdentifier`: enter com.[client].[app]
  - `CFBundleDisplayName`and `CFBundleName`: enter the name of your app
  - `UINewsstandApp`: enter false if you do not want to use Newsstand
-- `Application_.plist` is a Librelio specific plist, which can contain the following keys:
+- `Application_.plist` is a Librelio specific plist. An example of `Application_.plist`file as required by the app is available in the [Resources/Wind folder in this repository](https://github.com/libreliodev/iOS/blob/master/Wind/Application_.plist). It contains the following keys:
  - `AppId`: the ID on the App Store. If this key is present, the "Rate This App" feature will be activated, if the key is omitted, it will not
  - `BarColor`: colors of bar items, separated by `;`, for example `Black;LightGray;White`
  - `CachePrices`: if the value of this key is Yes (string), the app will cache app store prices
@@ -74,7 +74,7 @@ There are 3 important plist files:
  - `SpecificAppStoreIDs`: a dictionary containing [properly named issues](https://github.com/libreliodev/php-sdk/wiki/Upload) and their correspondance with legacy names
  - `SharedSecret`: a code that can be generated on iTunes Connect, required for In App subscriptions
  - `Splash`: Deprecated 
-- `Tabs.plist` is another Librelio specific plist, that defines the tabs displayed at the root level of the app. You can add as many tabs as you want in the app, by adding items in the root array of this plist, for example
+- `Tabs.plist` is another Librelio specific plist, that defines the tabs displayed at the root level of the app. An example of `Tabs.plist`file as required by the app is available in the [Resources/Wind folder in this repository](https://github.com/libreliodev/iOS/blob/master/Wind/Tabs.plist). You can add as many tabs as you want in the app, by adding items in the root array of this plist, for example:
  - `Magazines.plist?waupdate=30`:  displays the magazines grid view 
  - `file://localhost/`: displays the list of downloaded magazines
  - `http://www.mysite.com`: displays mysite.com
