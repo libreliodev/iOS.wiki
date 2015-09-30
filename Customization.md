@@ -57,7 +57,10 @@ The background needs to be provided in 1  size:
 
 ### Other Customizations
 There are 3 important plist files:
-- `Application.plist` is the standard info.plist found in standard projects, as documented in the [Apple Documentation](https://developer.apple.com/library/ios/documentation/general/Reference/InfoPlistKeyReference/Articles/AboutInformationPropertyListFiles.html) . One important thing to mention is that you can disable Newsstand by removing `<key>UINewsstandApp</key><true/>`
+- `Application.plist` is the standard info.plist found in standard projects, as documented in the [Apple Documentation(https://developer.apple.com/library/ios/documentation/general/Reference/InfoPlistKeyReference/Articles/AboutInformationPropertyListFiles.html). An example of `Application.plist`file as required by the app is avaialable in the [Resources/Wind folder in this repository](https://github.com/libreliodev/iOS/blob/master/Wind/Application.plist). You only need to change the following keys:
+ - `CFBundleIdentifier`: enter com.[client].[app]
+ - `CFBundleDisplayName`and `CFBundleName`: enter the name of your app
+ - `UINewsstandApp`: enter false if you do not want to use Newsstand
 - `Application_.plist` is a Librelio specific plist, which can contain the following keys:
  - `AppId`: the ID on the App Store. If this key is present, the "Rate This App" feature will be activated, if the key is omitted, it will not
  - `BarColor`: colors of bar items, separated by `;`, for example `Black;LightGray;White`
@@ -77,4 +80,3 @@ There are 3 important plist files:
  - `http://www.mysite.com`: displays mysite.com
 
 It's also possible to override the default translation files by adding `[languagecode].lproj/Application.strings` files to the app's resources (see https://github.com/libreliodev/iOS/issues/72)
-
